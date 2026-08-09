@@ -1,17 +1,26 @@
-# bloc_counter
+Counter BLoC App
+A modern Flutter Counter App built using BLoC State Management.
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Features
+Increment Counter
+Decrement Counter
+Reset Counter
+Counter never goes below 0
+Maximum value = 10
+SnackBar on Reset
+Maximum limit reached message
+Modern UI
+Responsive Design
+Technologies Used
+Flutter
+Dart
+flutter_bloc
+Equatable
+Project Structure
+lib
+ ├── bloc
+ ├── screens
+ ├── widgets
+ ├── theme
+ └── main.dart
+App Screenshots
